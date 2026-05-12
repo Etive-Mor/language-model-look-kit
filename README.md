@@ -8,6 +8,8 @@ A no-code security research prompt collection. You'll find some markdown files t
 
 The aim of the repository is that it costs less than $25 in tokens to highlight the most obvious security issues in your app. When finished, there'll be a list of `task.md` files, which describe in a human-readable format what needs looked at as a priority.
 
+Companion blog post: https://www.etive-mor.com/blog/carlini-style-vulnerability-hunting-on-a-budget/
+
 ## How to use this
 
 1. Copy the `./prompts` directory into your target repository at `./_look-kit/prompts/`
