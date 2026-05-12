@@ -49,6 +49,7 @@ If the CodeQL step was run, inspect the files at `./_look-kit/_onboarding/_secur
 
 ### Example Output Structure:
 
+```
 _look-kit/_onboarding/
 ├── _start.md
 ├── agent-task-list.md
@@ -59,7 +60,7 @@ _look-kit/_onboarding/
 ├── library-1.md
 ├── library-2.md
 └── ...
-
+```
 
 ### Additional Notes:
 - Focus on clarity and practicality.
