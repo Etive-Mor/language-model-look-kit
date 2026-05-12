@@ -8,7 +8,7 @@ Look at this repository and determine the following variables. Anywhere you're p
 
 - `${language}` - the primary programming languages in csv (eg C#)
 - `${language}` - the main frameworks used in csv format (eg .NET)
-- `${repository}` - the name of this repository (eg. liamlaverty/language-model-look-kit)
+- `${repository}` - the name of this repository (eg. etive-mor/language-model-look-kit)
 
 ---
 
