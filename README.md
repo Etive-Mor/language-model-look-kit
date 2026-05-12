@@ -50,3 +50,7 @@ _look-kit/
 ```
 
 In the directories, the interesting stuff is all in `./look-kit/_onboarding/security/tasks/task-{n}.md`
+
+## Sample output
+
+The files at `./_sample/` are a demonstration output for a faked C# application `Bookstore.API`.
