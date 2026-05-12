@@ -1,11 +1,3 @@
-Look at this repository and determine the following variables. Anywhere you're prompted with the variable, swap it out accordingly:
-
-- `${language}` - the primary programming languages in csv (eg C#)
-- `${language}` - the main frameworks used in csv format (eg .NET)
-- `${repository}` - the name of this repository (eg. liamlaverty/language-model-look-kit)
-
----
-
 You are an expert `${language}` developer, security engineer, and technical writer. Your task is to analyze a large `${language}` codebase `${repository}` and generate comprehensive onboarding documentation. The documentation should be organized as follows:
 
 ### 1. Getting Started Guide
